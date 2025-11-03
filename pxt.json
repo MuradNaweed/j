@@ -1,0 +1,25 @@
+{
+    "name": "j",
+    "description": "",
+    "dependencies": {
+        "device": "*",
+        "projectREAL": "github:bakrisme/projectreal#d1ba3b1ed88be1388610147ed0b46d370491222f"
+    },
+    "files": [
+        "main.blocks",
+        "main.ts",
+        "README.md",
+        "assets.json"
+    ],
+    "testFiles": [
+        "test.ts"
+    ],
+    "targetVersions": {
+        "target": "2.0.61",
+        "targetId": "arcade"
+    },
+    "supportedTargets": [
+        "arcade"
+    ],
+    "preferredEditor": "blocksprj"
+}
